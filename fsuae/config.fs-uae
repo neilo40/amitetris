@@ -1,0 +1,6 @@
+[config]
+floppy_drive_0 = ./fsuae/workbench130.adf
+hard_drive_0 = ./fsuae/hd
+kickstart_file = ./fsuae/kick130.rom
+console_debugger = 1
+mouse_speed = 50
